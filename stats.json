@@ -1,0 +1,351 @@
+{
+  "username": "cathrynlavery",
+  "generated": "2026-12-05T08:12:38.866Z",
+  "today": {
+    "date": "2026-12-05",
+    "total": 5329,
+    "byRepo": {
+      "LittleMight-hq/framepup": {
+        "additions": 4023,
+        "deletions": 250
+      },
+      "cathrynlavery/outfitdj": {
+        "additions": 1282,
+        "deletions": 167
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 24,
+        "deletions": 0
+      }
+    }
+  },
+  "week": {
+    "total": 864602,
+    "byRepo": {
+      "LittleMight-hq/framepup": {
+        "additions": 125113,
+        "deletions": 1581
+      },
+      "cathrynlavery/outfitdj": {
+        "additions": 13838,
+        "deletions": 1647
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 27211,
+        "deletions": 276003
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 8895,
+        "deletions": 748
+      },
+      "LittleMight-hq/printing-press-library-private": {
+        "additions": 671084,
+        "deletions": 77978
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 1774,
+        "deletions": 17
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 2029,
+        "deletions": 140
+      },
+      "LittleMight-hq/pp-govbids": {
+        "additions": 725,
+        "deletions": 0
+      },
+      "mvanhorn/cli-printing-press": {
+        "additions": 85,
+        "deletions": 8
+      },
+      "cathrynlavery/cathrynlavery": {
+        "additions": 1,
+        "deletions": 1
+      },
+      "RonanRx/ronanrx-ios": {
+        "additions": 357,
+        "deletions": 14
+      },
+      "cathrynlavery/diagram-design": {
+        "additions": 2413,
+        "deletions": 62
+      },
+      "cathrynlavery/printing-press-library-private": {
+        "additions": 2018,
+        "deletions": 6
+      },
+      "LittleMight-hq/diagramdesign-dev": {
+        "additions": 70,
+        "deletions": 68
+      },
+      "cathrynlavery/tally-skill": {
+        "additions": 2177,
+        "deletions": 257
+      },
+      "cathrynlavery/kids-learning-app": {
+        "additions": 3473,
+        "deletions": 0
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 725,
+        "deletions": 0
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 539,
+        "deletions": 126
+      },
+      "mvanhorn/printing-press-library": {
+        "additions": 1180,
+        "deletions": 0
+      },
+      "RonanRx/printing-press-library": {
+        "additions": 644,
+        "deletions": 1
+      },
+      "cathrynlavery/yap-studio": {
+        "additions": 251,
+        "deletions": 52
+      }
+    }
+  },
+  "byDay": {
+    "2026-12-05": {
+      "LittleMight-hq/framepup": {
+        "additions": 4023,
+        "deletions": 250
+      },
+      "cathrynlavery/outfitdj": {
+        "additions": 1282,
+        "deletions": 167
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 24,
+        "deletions": 0
+      }
+    },
+    "2026-12-04": {
+      "LittleMight-hq/framepup": {
+        "additions": 121090,
+        "deletions": 1331
+      },
+      "cathrynlavery/outfitdj": {
+        "additions": 1559,
+        "deletions": 107
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 2435,
+        "deletions": 392
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 148,
+        "deletions": 18
+      },
+      "LittleMight-hq/printing-press-library-private": {
+        "additions": 10317,
+        "deletions": 4849
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 715,
+        "deletions": 3
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 2001,
+        "deletions": 136
+      }
+    },
+    "2026-12-02": {
+      "cathrynlavery/outfitdj": {
+        "additions": 754,
+        "deletions": 186
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 1466,
+        "deletions": 81
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 5810,
+        "deletions": 445
+      },
+      "LittleMight-hq/pp-govbids": {
+        "additions": 725,
+        "deletions": 0
+      },
+      "mvanhorn/cli-printing-press": {
+        "additions": 85,
+        "deletions": 8
+      }
+    },
+    "2026-12-01": {
+      "cathrynlavery/outfitdj": {
+        "additions": 4263,
+        "deletions": 250
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 6886,
+        "deletions": 274736
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 1882,
+        "deletions": 164
+      },
+      "LittleMight-hq/printing-press-library-private": {
+        "additions": 1300,
+        "deletions": 9
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 1057,
+        "deletions": 12
+      },
+      "cathrynlavery/cathrynlavery": {
+        "additions": 1,
+        "deletions": 1
+      },
+      "RonanRx/ronanrx-ios": {
+        "additions": 357,
+        "deletions": 14
+      },
+      "cathrynlavery/diagram-design": {
+        "additions": 1344,
+        "deletions": 2
+      },
+      "cathrynlavery/printing-press-library-private": {
+        "additions": 696,
+        "deletions": 0
+      },
+      "LittleMight-hq/diagramdesign-dev": {
+        "additions": 70,
+        "deletions": 68
+      },
+      "cathrynlavery/tally-skill": {
+        "additions": 2177,
+        "deletions": 257
+      },
+      "cathrynlavery/kids-learning-app": {
+        "additions": 3473,
+        "deletions": 0
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 106,
+        "deletions": 0
+      }
+    },
+    "2026-11-30": {
+      "cathrynlavery/outfitdj": {
+        "additions": 1173,
+        "deletions": 696
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 2497,
+        "deletions": 63
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 437,
+        "deletions": 67
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 2,
+        "deletions": 2
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 447,
+        "deletions": 92
+      },
+      "mvanhorn/printing-press-library": {
+        "additions": 1180,
+        "deletions": 0
+      },
+      "cathrynlavery/diagram-design": {
+        "additions": 1069,
+        "deletions": 60
+      }
+    },
+    "2026-11-29": {
+      "cathrynlavery/outfitdj": {
+        "additions": 19,
+        "deletions": 7
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 6902,
+        "deletions": 163
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 130,
+        "deletions": 37
+      },
+      "LittleMight-hq/printing-press-library-private": {
+        "additions": 180125,
+        "deletions": 84
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 80,
+        "deletions": 31
+      },
+      "cathrynlavery/printing-press-library-private": {
+        "additions": 1322,
+        "deletions": 6
+      },
+      "RonanRx/printing-press-library": {
+        "additions": 644,
+        "deletions": 1
+      }
+    },
+    "2026-11-28": {
+      "cathrynlavery/outfitdj": {
+        "additions": 4788,
+        "deletions": 234
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 664,
+        "deletions": 78
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 470,
+        "deletions": 17
+      },
+      "LittleMight-hq/printing-press-library-private": {
+        "additions": 355377,
+        "deletions": 72715
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 12,
+        "deletions": 3
+      }
+    },
+    "2026-12-03": {
+      "LittleMight-hq/dot-agents": {
+        "additions": 6337,
+        "deletions": 490
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 18,
+        "deletions": 0
+      },
+      "LittleMight-hq/printing-press-library-private": {
+        "additions": 123965,
+        "deletions": 321
+      },
+      "cathrynlavery/yap-studio": {
+        "additions": 251,
+        "deletions": 52
+      }
+    },
+    "2026-11-19": {
+      "LittleMight-hq/fleet-ops": {
+        "additions": 27,
+        "deletions": 3
+      }
+    },
+    "2026-11-06": {
+      "LittleMight-hq/fleet-ops": {
+        "additions": 1,
+        "deletions": 1
+      }
+    },
+    "2026-11-27": {
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 619,
+        "deletions": 0
+      }
+    }
+  }
+}
