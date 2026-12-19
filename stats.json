@@ -1,0 +1,333 @@
+{
+  "username": "cathrynlavery",
+  "generated": "2026-12-19T08:10:34.481Z",
+  "today": {
+    "date": "2026-12-19",
+    "total": 15418,
+    "byRepo": {
+      "BestSelf-Company/helm-native": {
+        "additions": 11342,
+        "deletions": 601
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 277,
+        "deletions": 29
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 1801,
+        "deletions": 2
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 675,
+        "deletions": 5
+      },
+      "LittleMight-hq/operator-stack": {
+        "additions": 1323,
+        "deletions": 22
+      }
+    }
+  },
+  "week": {
+    "total": 406920,
+    "byRepo": {
+      "BestSelf-Company/helm-native": {
+        "additions": 24171,
+        "deletions": 3153
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 637,
+        "deletions": 34
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 94632,
+        "deletions": 2883
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 98994,
+        "deletions": 94
+      },
+      "LittleMight-hq/operator-stack": {
+        "additions": 133364,
+        "deletions": 37
+      },
+      "cathrynlavery/skills": {
+        "additions": 22,
+        "deletions": 2
+      },
+      "cathrynlavery/tailscale-superpowers": {
+        "additions": 22,
+        "deletions": 2
+      },
+      "mixlayer/mixlayer-www-v2": {
+        "additions": 1588,
+        "deletions": 347
+      },
+      "cathrynlavery/yap-studio": {
+        "additions": 26052,
+        "deletions": 956
+      },
+      "mvanhorn/printing-press-library": {
+        "additions": 1951,
+        "deletions": 12
+      },
+      "LittleMight-hq/framepup": {
+        "additions": 7779,
+        "deletions": 636
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 2243,
+        "deletions": 494
+      },
+      "mvanhorn/cli-printing-press": {
+        "additions": 164,
+        "deletions": 13
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 1066,
+        "deletions": 1613
+      },
+      "LittleMight-hq/littlemight-products": {
+        "additions": 6391,
+        "deletions": 1191
+      },
+      "cathrynlavery/spend-optimizer": {
+        "additions": 642,
+        "deletions": 448
+      },
+      "cathrynlavery/outfitdj": {
+        "additions": 7202,
+        "deletions": 919
+      }
+    }
+  },
+  "byDay": {
+    "2026-12-19": {
+      "BestSelf-Company/helm-native": {
+        "additions": 11342,
+        "deletions": 601
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 277,
+        "deletions": 29
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 1801,
+        "deletions": 2
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 675,
+        "deletions": 5
+      },
+      "LittleMight-hq/operator-stack": {
+        "additions": 1323,
+        "deletions": 22
+      }
+    },
+    "2026-12-18": {
+      "BestSelf-Company/helm-native": {
+        "additions": 4945,
+        "deletions": 934
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 10183,
+        "deletions": 999
+      },
+      "cathrynlavery/skills": {
+        "additions": 21,
+        "deletions": 2
+      },
+      "cathrynlavery/tailscale-superpowers": {
+        "additions": 21,
+        "deletions": 2
+      },
+      "mixlayer/mixlayer-www-v2": {
+        "additions": 670,
+        "deletions": 111
+      }
+    },
+    "2026-12-17": {
+      "BestSelf-Company/helm-native": {
+        "additions": 3046,
+        "deletions": 638
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 360,
+        "deletions": 5
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 3575,
+        "deletions": 258
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 95815,
+        "deletions": 67
+      },
+      "cathrynlavery/yap-studio": {
+        "additions": 2194,
+        "deletions": 214
+      },
+      "mvanhorn/printing-press-library": {
+        "additions": 1405,
+        "deletions": 8
+      },
+      "LittleMight-hq/framepup": {
+        "additions": 11,
+        "deletions": 7
+      }
+    },
+    "2026-12-16": {
+      "BestSelf-Company/helm-native": {
+        "additions": 3766,
+        "deletions": 849
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 5987,
+        "deletions": 281
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 1998,
+        "deletions": 433
+      },
+      "LittleMight-hq/operator-stack": {
+        "additions": 130235,
+        "deletions": 8
+      },
+      "cathrynlavery/yap-studio": {
+        "additions": 102,
+        "deletions": 65
+      },
+      "cathrynlavery/skills": {
+        "additions": 1,
+        "deletions": 0
+      },
+      "cathrynlavery/tailscale-superpowers": {
+        "additions": 1,
+        "deletions": 0
+      },
+      "mvanhorn/cli-printing-press": {
+        "additions": 164,
+        "deletions": 13
+      },
+      "LittleMight-hq/framepup": {
+        "additions": 3509,
+        "deletions": 612
+      }
+    },
+    "2026-12-15": {
+      "BestSelf-Company/helm-native": {
+        "additions": 902,
+        "deletions": 125
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 11776,
+        "deletions": 1108
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 1,
+        "deletions": 1
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 145,
+        "deletions": 12
+      },
+      "cathrynlavery/yap-studio": {
+        "additions": 12219,
+        "deletions": 251
+      },
+      "mixlayer/mixlayer-www-v2": {
+        "additions": 95,
+        "deletions": 10
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 1066,
+        "deletions": 1613
+      },
+      "LittleMight-hq/littlemight-products": {
+        "additions": 6391,
+        "deletions": 1191
+      },
+      "cathrynlavery/spend-optimizer": {
+        "additions": 642,
+        "deletions": 448
+      }
+    },
+    "2026-12-12": {
+      "BestSelf-Company/helm-native": {
+        "additions": 170,
+        "deletions": 6
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 1821,
+        "deletions": 139
+      },
+      "LittleMight-hq/operator-stack": {
+        "additions": 1806,
+        "deletions": 7
+      },
+      "cathrynlavery/yap-studio": {
+        "additions": 9898,
+        "deletions": 197
+      },
+      "mvanhorn/printing-press-library": {
+        "additions": 546,
+        "deletions": 4
+      },
+      "LittleMight-hq/framepup": {
+        "additions": 4259,
+        "deletions": 17
+      },
+      "cathrynlavery/outfitdj": {
+        "additions": 4618,
+        "deletions": 319
+      }
+    },
+    "2026-12-14": {
+      "LittleMight-hq/dot-agents": {
+        "additions": 57829,
+        "deletions": 89
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 242,
+        "deletions": 58
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 1335,
+        "deletions": 10
+      },
+      "cathrynlavery/yap-studio": {
+        "additions": 2,
+        "deletions": 1
+      },
+      "mixlayer/mixlayer-www-v2": {
+        "additions": 583,
+        "deletions": 71
+      }
+    },
+    "2026-12-13": {
+      "LittleMight-hq/dot-agents": {
+        "additions": 1660,
+        "deletions": 7
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 2,
+        "deletions": 2
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 1024,
+        "deletions": 0
+      },
+      "cathrynlavery/yap-studio": {
+        "additions": 1637,
+        "deletions": 228
+      },
+      "mixlayer/mixlayer-www-v2": {
+        "additions": 240,
+        "deletions": 155
+      },
+      "cathrynlavery/outfitdj": {
+        "additions": 2584,
+        "deletions": 600
+      }
+    }
+  }
+}
