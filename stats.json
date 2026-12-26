@@ -1,0 +1,313 @@
+{
+  "username": "cathrynlavery",
+  "generated": "2026-12-26T08:11:23.639Z",
+  "today": {
+    "date": "2026-12-26",
+    "total": 432,
+    "byRepo": {
+      "LittleMight-hq/dot-agents": {
+        "additions": 432,
+        "deletions": 0
+      }
+    }
+  },
+  "week": {
+    "total": 539251,
+    "byRepo": {
+      "cathrynlavery/copycat": {
+        "additions": 204887,
+        "deletions": 47366
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 213981,
+        "deletions": 17929
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 6224,
+        "deletions": 769
+      },
+      "BestSelf-Company/deeper-daily": {
+        "additions": 3877,
+        "deletions": 3269
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 4355,
+        "deletions": 328
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 27430,
+        "deletions": 1847
+      },
+      "LittleMight-hq/operator-stack": {
+        "additions": 36517,
+        "deletions": 5083
+      },
+      "BestSelf-Company/deeper-daily-landing-page": {
+        "additions": 174,
+        "deletions": 386
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 1773,
+        "deletions": 126
+      },
+      "cathrynlavery/skills": {
+        "additions": 26,
+        "deletions": 9
+      },
+      "cathrynlavery/neon-build": {
+        "additions": 26,
+        "deletions": 9
+      },
+      "LittleMight-hq/framepup": {
+        "additions": 144,
+        "deletions": 82
+      },
+      "mvanhorn/printing-press-library": {
+        "additions": 36423,
+        "deletions": 5068
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 1770,
+        "deletions": 73
+      },
+      "BestSelf-Company/helm-marketing-site": {
+        "additions": 0,
+        "deletions": 30
+      },
+      "cathrynlavery/codex-build": {
+        "additions": 148,
+        "deletions": 61
+      },
+      "cathrynlavery/codex-skill": {
+        "additions": 18,
+        "deletions": 20
+      },
+      "cathrynlavery/diagram-design": {
+        "additions": 324,
+        "deletions": 196
+      },
+      "cathrynlavery/decision-pages": {
+        "additions": 1154,
+        "deletions": 13
+      }
+    }
+  },
+  "byDay": {
+    "2026-12-24": {
+      "cathrynlavery/copycat": {
+        "additions": 37793,
+        "deletions": 6328
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 32949,
+        "deletions": 49
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 269,
+        "deletions": 0
+      },
+      "BestSelf-Company/deeper-daily": {
+        "additions": 865,
+        "deletions": 2599
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 88,
+        "deletions": 2
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 20021,
+        "deletions": 1080
+      },
+      "LittleMight-hq/operator-stack": {
+        "additions": 70,
+        "deletions": 7
+      },
+      "BestSelf-Company/deeper-daily-landing-page": {
+        "additions": 174,
+        "deletions": 386
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 32,
+        "deletions": 10
+      }
+    },
+    "2026-12-23": {
+      "cathrynlavery/copycat": {
+        "additions": 96158,
+        "deletions": 20759
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 11409,
+        "deletions": 233
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 803,
+        "deletions": 4
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 5077,
+        "deletions": 490
+      },
+      "cathrynlavery/skills": {
+        "additions": 17,
+        "deletions": 9
+      },
+      "cathrynlavery/neon-build": {
+        "additions": 17,
+        "deletions": 9
+      }
+    },
+    "2026-12-22": {
+      "cathrynlavery/copycat": {
+        "additions": 70936,
+        "deletions": 20279
+      },
+      "LittleMight-hq/dot-agents": {
+        "additions": 143470,
+        "deletions": 9812
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 4896,
+        "deletions": 740
+      },
+      "BestSelf-Company/deeper-daily": {
+        "additions": 2372,
+        "deletions": 506
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 3340,
+        "deletions": 321
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 2248,
+        "deletions": 261
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 44,
+        "deletions": 8
+      },
+      "LittleMight-hq/framepup": {
+        "additions": 144,
+        "deletions": 82
+      },
+      "mvanhorn/printing-press-library": {
+        "additions": 36423,
+        "deletions": 5068
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 32,
+        "deletions": 32
+      },
+      "BestSelf-Company/helm-marketing-site": {
+        "additions": 0,
+        "deletions": 30
+      },
+      "cathrynlavery/codex-build": {
+        "additions": 148,
+        "deletions": 61
+      },
+      "cathrynlavery/codex-skill": {
+        "additions": 18,
+        "deletions": 20
+      },
+      "cathrynlavery/diagram-design": {
+        "additions": 324,
+        "deletions": 196
+      }
+    },
+    "2026-12-26": {
+      "LittleMight-hq/dot-agents": {
+        "additions": 432,
+        "deletions": 0
+      }
+    },
+    "2026-12-25": {
+      "LittleMight-hq/dot-agents": {
+        "additions": 1344,
+        "deletions": 52
+      },
+      "BestSelf-Company/deeper-daily": {
+        "additions": 640,
+        "deletions": 164
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 2,
+        "deletions": 0
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 3,
+        "deletions": 3
+      }
+    },
+    "2026-12-21": {
+      "LittleMight-hq/dot-agents": {
+        "additions": 816,
+        "deletions": 0
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 954,
+        "deletions": 27
+      },
+      "BestSelf-Company/bestself-workspace": {
+        "additions": 122,
+        "deletions": 1
+      },
+      "LittleMight-hq/operator-stack": {
+        "additions": 36447,
+        "deletions": 5076
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 1496,
+        "deletions": 53
+      },
+      "cathrynlavery/skills": {
+        "additions": 9,
+        "deletions": 0
+      },
+      "cathrynlavery/neon-build": {
+        "additions": 9,
+        "deletions": 0
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 1241,
+        "deletions": 0
+      }
+    },
+    "2026-12-20": {
+      "LittleMight-hq/dot-agents": {
+        "additions": 744,
+        "deletions": 0
+      },
+      "LittleMight-hq/fleet-ops": {
+        "additions": 105,
+        "deletions": 2
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 45,
+        "deletions": 1
+      }
+    },
+    "2026-12-19": {
+      "LittleMight-hq/dot-agents": {
+        "additions": 22817,
+        "deletions": 7783
+      },
+      "BestSelf-Company/helm-native": {
+        "additions": 81,
+        "deletions": 13
+      },
+      "BestSelf-Company/bestself-theme": {
+        "additions": 156,
+        "deletions": 54
+      },
+      "LittleMight-hq/littlemight": {
+        "additions": 497,
+        "deletions": 41
+      },
+      "cathrynlavery/decision-pages": {
+        "additions": 1154,
+        "deletions": 13
+      }
+    }
+  }
+}
